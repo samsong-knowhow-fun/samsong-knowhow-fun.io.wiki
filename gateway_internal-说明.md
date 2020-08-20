@@ -104,7 +104,7 @@
 	</tr>
 </table>
 
-###返回值说明
+### 返回值说明
 <table>
 	<tr>
     	<th width=20%, bgcolor=#aaaaaa>格式</th>
@@ -148,17 +148,17 @@
     </tr>
 </table>
 
-#扩展接口
+# 扩展接口
 以上参数以数组的形式提供可实现同时多个post请求
 
-###example:
+### example:
 [
 <br>
 {"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_MG", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_AG", "method":"bz.trade.get.balance"}
 <br>
 ]
 
-###curl example：
+### curl example：
 curl -H "Content-Type:application/json" -X POST -d '<br>
 {"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_MG", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_AG", "method":"bz.trade.get.balance"}
 <br> 
