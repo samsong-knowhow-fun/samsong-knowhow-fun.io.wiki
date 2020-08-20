@@ -154,9 +154,7 @@
 ###example:
 [
 <br>
-```josn
 {"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_MG", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_KY", "method":"bz.trade.get.balance"},{"user\_id":"danke001","app\_id":"198600200737271808","game\_platform\_code":"BZ\_GAME\_AG", "method":"bz.trade.get.balance"}
-```
 <br>
 ]
 
